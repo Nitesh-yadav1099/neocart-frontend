@@ -1,0 +1,30 @@
+.categoryContainer {
+  padding: 1rem 2rem;
+  background-color: #f4f4f4;
+  border-bottom: 1px solid #ddd;
+}
+
+.categoryList {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.categoryItem {
+  font-size: 1.1rem;
+  cursor: pointer;
+  font-weight: 500;
+  color: #333;
+}
+
+.categoryItem:hover {
+  color: #007bff;
+}
+
+/* Add this to the bottom of CategoryList.module.css */
+.link {
+  text-decoration: none;
+  color: inherit;
+}
